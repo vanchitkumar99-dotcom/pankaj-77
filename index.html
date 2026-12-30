@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Community | Join Telegram Channel</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        telegram: '#229ED9',
+                        gold: {
+                            400: '#FACC15',
+                            500: '#EAB308',
+                            600: '#CA8A04',
+                        },
+                        darkbg: '#06090F',
+                        cardbg: 'rgba(17, 24, 39, 0.65)',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-6px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 15px rgba(34, 158, 217, 0.4), 0 0 30px rgba(34, 158, 217, 0.2)' },
+                            '100%': { boxShadow: '0 0 25px rgba(34, 158, 217, 0.7), 0 0 50px rgba(234, 179, 8, 0.35)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Glassmorphism & Background Utilities */
+        body {
+            background-color: #06090F;
+            background-image: 
+                radial-gradient(circle at 15% 10%, rgba(34, 158, 217, 0.14) 0%, transparent 40%),
+                radial-gradient(circle at 85% 20%, rgba(234, 179, 8, 0.1) 0%, transparent 35%),
+                radial-gradient(circle at 50% 90%, rgba(34, 158, 217, 0.08) 0%, transparent 50%);
+            background-attachment: fixed;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-badge {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-shimmer {
+            background: linear-gradient(
+                110deg,
+                #0284c7 0%,
+                #229ED9 40%,
+                #38bdf8 50%,
+                #229ED9 60%,
+                #0284c7 100%
+            );
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite, glow 2s ease-in-out infinite alternate;
+        }
+
+        .btn-shimmer:hover {
+            transform: translateY(-2px) scale(1.01);
+        }
+
+        .btn-shimmer:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FEF08A 0%, #FACC15 50%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-telegram selection:text-white pb-24 sm:pb-8">
+
+    <!-- Main Centered Container -->
+    <main class="w-full max-w-md mx-auto px-4 pt-6 sm:pt-10 pb-8 flex-1 flex flex-col items-center">
+
+        <!-- 5. Urgency Banner with Countdown Timer -->
+        <div class="w-full mb-6 rounded-2xl bg-gradient-to-r from-amber-500/15 via-yellow-500/10 to-amber-500/15 border border-amber-500/30 px-4 py-2.5 flex items-center justify-between shadow-lg">
+            <div class="flex items-center gap-2">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-500"></span>
+                </span>
+                <span class="text-xs font-semibold text-amber-300 tracking-wide uppercase">Free Access Closing Soon</span>
+            </div>
+            <div id="countdown" class="font-mono text-sm font-bold text-white bg-black/50 px-2.5 py-0.5 rounded-lg border border-amber-500/20">
+                04:59
+            </div>
+        </div>
+
+        <!-- 1. Main Profile Glassmorphism Card -->
+        <div class="glass-card w-full rounded-3xl p-6 sm:p-7 flex flex-col items-center text-center shadow-2xl relative overflow-hidden">
+            <!-- Top Subtle Accent Glow Line -->
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-telegram to-transparent opacity-80"></div>
+
+            <!-- Circular Avatar / Logo -->
+            <div class="relative mb-4 animate-float">
+                <div class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-telegram via-cyan-400 to-amber-400 opacity-70 blur-sm animate-pulse-slow"></div>
+                <img 
+                    src="https://placehold.co/160x160/0f172a/38bdf8?text=VIP" 
+                    onerror="this.onerror=null;this.src='https://placehold.co/160x160/0f172a/facc15?text=LOGO';"
+                    alt="Official Channel Avatar" 
+                    class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-2 border-white/20 shadow-xl"
+                >
+                <!-- Telegram Mini Corner Badge -->
+                <div class="absolute bottom-0 right-0 bg-telegram text-white p-1.5 rounded-full border-2 border-slate-900 shadow-lg">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- Bold Channel Name & Verified Checkmark -->
+            <div class="flex items-center justify-center gap-1.5 mb-1.5">
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                    Official Channel
+                </h1>
+                <!-- Verified Badge SVG -->
+                <span class="inline-flex items-center justify-center text-telegram" title="Verified Community">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-label="Verified">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.9 14.7l-3.8-3.8 1.4-1.4 2.4 2.4 5.9-5.9 1.4 1.4-7.3 7.3z"/>
+                    </svg>
+                </span>
+            </div>
+
+            <!-- Tagline -->
+            <p class="text-sm sm:text-base text-slate-300 font-medium leading-relaxed max-w-xs mb-5">
+                India's Fastest-Growing Premium Community for <span class="gold-gradient-text font-semibold">Daily Exclusive Updates</span> & Insights.
+            </p>
+
+            <!-- 2. Live Subscriber Counter -->
+            <div class="w-full glass-badge rounded-2xl py-2.5 px-4 mb-5 flex items-center justify-center gap-2.5">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                </span>
+                <span class="text-sm text-slate-300 font-medium">
+                    <strong id="member-count" class="text-white font-bold tabular-nums">48,924</strong>+ Active Members
+                </span>
+            </div>
+
+            <!-- 3. Primary Glowing Animated CTA Button -->
+            <a 
+                href="https://t.me/+r5ANiBSMBc5mMDk1" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="btn-shimmer w-full rounded-2xl py-4 px-6 flex items-center justify-center gap-3 text-white font-extrabold text-base sm:text-lg tracking-wide transition-all duration-200 shadow-xl cursor-pointer group"
+            >
+                <i data-lucide="send" class="w-5 h-5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+                <span>JOIN TELEGRAM CHANNEL</span>
+            </a>
+
+            <!-- Trust Badges Row -->
+            <div class="w-full flex flex-wrap items-center justify-center gap-2 mt-5 pt-4 border-t border-white/10">
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
+                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    100% Free to Join
+                </span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
+                    <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-400"></i>
+                    Daily Updates
+                </span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/10">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5 text-telegram"></i>
+                    Verified Community
+                </span>
+            </div>
+        </div>
+
+        <!-- 4. "Why Join Us?" 3-Card Feature Grid -->
+        <section class="w-full mt-7">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <div class="h-px w-8 bg-gradient-to-r from-transparent to-slate-600"></div>
+                <h2 class="text-xs font-bold uppercase tracking-widest text-slate-400">Why Join Us?</h2>
+                <div class="h-px w-8 bg-gradient-to-l from-transparent to-slate-600"></div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-3">
+                <!-- Feature Card 1 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-4 hover:border-telegram/40 transition-colors duration-200">
+                    <div class="p-2.5 rounded-xl bg-telegram/15 text-telegram border border-telegram/20 shrink-0">
+                        <i data-lucide="zap" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-white mb-0.5">Fast Updates</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Get instant real-time notifications directly on your phone so you never miss an important update.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-4 hover:border-amber-400/40 transition-colors duration-200">
+                    <div class="p-2.5 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
+                        <i data-lucide="trending-up" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-white mb-0.5">Accurate Analysis & Insights</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Carefully researched information and daily breakdowns curated by our experienced community admins.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="glass-card rounded-2xl p-4 flex items-start gap-4 hover:border-emerald-400/40 transition-colors duration-200">
+                    <div class="p-2.5 rounded-xl bg-emerald-500/15 text-emerald-400 border border-emerald-500/20 shrink-0">
+                        <i data-lucide="headphones" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-white mb-0.5">Dedicated Support</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            A friendly, helpful community environment with regular Q&A and active member guidance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secondary Inline CTA (Visible on Desktop & Mobile above footer) -->
+        <div class="w-full mt-7 hidden sm:block">
+            <a 
+                href="https://t.me/+r5ANiBSMBc5mMDk1" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="w-full rounded-2xl py-3.5 px-6 bg-slate-800/80 hover:bg-telegram border border-white/10 hover:border-telegram text-white font-bold text-sm flex items-center justify-center gap-2 transition-all duration-200 shadow-lg"
+            >
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Join Now on Telegram</span>
+            </a>
+        </div>
+
+        <!-- 7. Clean Footer with Disclaimer -->
+        <footer class="w-full mt-8 pt-4 border-t border-white/5 text-center">
+            <p class="text-[11px] text-slate-500 leading-relaxed">
+                <strong>Disclaimer:</strong> This channel is strictly for informational and educational purposes only. We are not affiliated with Telegram LLC. Please verify all information independently before taking any action.
+            </p>
+            <p class="text-[11px] text-slate-600 mt-2">
+                &copy; <span id="current-year">2026</span> Official Channel. All rights reserved.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- 6. Sticky Bottom CTA Bar (Mobile-First Optimization) -->
+    <div class="fixed bottom-0 left-0 right-0 p-3 bg-darkbg/85 backdrop-blur-xl border-t border-white/10 sm:hidden z-50">
+        <a 
+            href="https://t.me/+r5ANiBSMBc5mMDk1" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="btn-shimmer w-full rounded-xl py-3.5 px-4 flex items-center justify-center gap-2.5 text-white font-bold text-sm tracking-wide shadow-lg"
+        >
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Join Now on Telegram</span>
+        </a>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize Lucide Icons safely
+            try {
+                if (typeof lucide !== 'undefined') {
+                    lucide.createIcons();
+                }
+            } catch (e) {
+                console.warn('Lucide icons failed to initialize:', e);
+            }
+
+            // Set dynamic year in footer
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // 5-Minute Countdown Timer for Urgency Banner
+            let totalSeconds = 5 * 60 - 1; // 04:59
+            const countdownEl = document.getElementById('countdown');
+
+            if (countdownEl) {
+                const timerInterval = setInterval(() => {
+                    const minutes = Math.floor(totalSeconds / 60);
+                    const seconds = totalSeconds % 60;
+
+                    countdownEl.textContent = 
+                        `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+
+                    if (totalSeconds > 0) {
+                        totalSeconds--;
+                    } else {
+                        // Reset smoothly for continuous urgency or show final state
+                        totalSeconds = 5 * 60 - 1;
+                    }
+                }, 1000);
+            }
+
+            // Subtle Live Member Counter Simulation
+            const memberCountEl = document.getElementById('member-count');
+            let currentMembers = 48924;
+
+            if (memberCountEl) {
+                setInterval(() => {
+                    // Randomly add 1 to 3 members occasionally to feel alive
+                    const increment = Math.floor(Math.random() * 3) + 1;
+                    currentMembers += increment;
+                    memberCountEl.textContent = currentMembers.toLocaleString('en-IN');
+                }, 4500);
+            }
+        });
+    </script>
+</body>
+</html>
